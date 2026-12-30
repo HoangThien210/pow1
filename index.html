@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pow Shop — Bánh mì & Đồ uống</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#top" class="brand-left">
+                <div class="brand-avatar">POW</div>
+                <div class="brand-text">
+                    <strong>Pow Shop</strong>
+                    <span>Bánh mì & Đồ uống</span>
+                </div>
+            </a>
+            <div class="header-right">
+                <a href="https://www.google.com/maps/search/?api=1&query=1+Nguyễn+Huệ,+An+Cựu,+TP.+Huế" target="_blank" rel="noopener noreferrer" class="header-address">
+                    📍 1 Nguyễn Huệ, An Cựu, TP. Huế
+                </a>
+                <a href="tel:0329580139" class="header-phone">📞 0329 580 139</a>
+            </div>
+        </div>
+    </header>
+
+    <div id="top" class="page-container">
+        <section class="hero">
+            <div class="hero-left">
+                <span class="hero-status"><i class="dot"></i> Mở cửa mỗi ngày · 08:00 - 24:00</span>
+                <h1>Bánh mì nóng giòn & Đồ uống mát lạnh tại Huế</h1>
+                <p>Chọn món bánh mì yêu thích, đồ uống mát lạnh nhanh, đặt đơn tại web và trực tiếp tại shop.</p>
+                <div class="hero-actions">
+                    <a href="#menu-section" class="btn-dark">Xem thực đơn ↓</a>
+                    <a href="tel:0329580139" class="btn-light">📞 0329 580 139</a>
+                </div>
+            </div>
+            <div class="hero-seal">
+                <div class="seal-inner">
+                    <span class="seal-title">POW</span>
+                    <span class="seal-sub">BREAD & DRINK</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="toolbar">
+            <nav class="filter-bar" aria-label="Bộ lọc thực đơn">
+                <button type="button" class="filter-btn active" data-filter="all">Tất cả</button>
+                <button type="button" class="filter-btn" data-filter="banhmi">🥖 Bánh mì</button>
+                <button type="button" class="filter-btn" data-filter="douong">🥤 Đồ uống</button>
+                <button type="button" class="filter-btn" data-filter="topping">⊕ Thêm đồ</button>
+            </nav>
+        </div>
+
+        <div id="menu-section" class="content-layout">
+            <main class="catalog">
+                <section class="category-block" data-category="banhmi">
+                    <div class="category-header">
+                        <h2>Bánh mì nóng giòn</h2>
+                        <span>9 món</span>
+                    </div>
+                    <div class="grid-3">
+                        <article class="product-card" data-id="bm-bachi" data-name="Bánh mì ba chỉ" data-price="20000">
+                            <div class="thumb">
+                                <span class="badge">Bán chạy</span>
+                                <img src="images/9.jpg" alt="Bánh mì ba chỉ">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì ba chỉ</h3>
+                                <p>Ba chỉ quay giòn bì, đồ chua, rau thơm.</p>
+                                <div class="card-bottom">
+                                    <span class="price">20.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-opla" data-name="Bánh mì ốp la" data-price="15000">
+                            <div class="thumb">
+                                <img src="images/1.jpg" alt="Bánh mì ốp la">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì ốp la</h3>
+                                <p>Trứng ốp la lòng đào, dưa leo, xì dầu.</p>
+                                <div class="card-bottom">
+                                    <span class="price">15.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-pate" data-name="Bánh mì pate" data-price="15000">
+                            <div class="thumb">
+                                <img src="images/6.webp" alt="Bánh mì pate">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì pate</h3>
+                                <p>Pate gan béo ngậy, dưa leo, đồ chua.</p>
+                                <div class="card-bottom">
+                                    <span class="price">15.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-banhloc" data-name="Bánh mì bánh lọc" data-price="18000">
+                            <div class="thumb">
+                                <span class="badge">Đặc sản Huế</span>
+                                <img src="images/2.jpg" alt="Bánh mì bánh lọc">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì bánh lọc</h3>
+                                <p>Bánh bột lọc dai mềm, hành phi, nước mắm ớt.</p>
+                                <div class="card-bottom">
+                                    <span class="price">18.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-banhloc-opla" data-name="Bánh mì bánh lọc ốp la" data-price="22000">
+                            <div class="thumb">
+                                <img src="images/5.jpg" alt="Bánh mì bánh lọc ốp la">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì bánh lọc ốp la</h3>
+                                <p>Bánh lọc Huế kết hợp trứng ốp la béo bùi.</p>
+                                <div class="card-bottom">
+                                    <span class="price">22.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-ca" data-name="Bánh mì cá" data-price="20000">
+                            <div class="thumb">
+                                <img src="images/4.jpg" alt="Bánh mì cá">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì cá</h3>
+                                <p>Cá kho sốt cà đậm vị, dưa leo, ngò rí.</p>
+                                <div class="card-bottom">
+                                    <span class="price">20.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-thapcam" data-name="Bánh mì thập cẩm" data-price="25000">
+                            <div class="thumb">
+                                <span class="badge">Đầy đủ</span>
+                                <img src="images/7.jpg" alt="Bánh mì thập cẩm">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì thập cẩm</h3>
+                                <p>Ba chỉ quay, chả lụa, pate và trứng ốp la.</p>
+                                <div class="card-bottom">
+                                    <span class="price">25.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-chalua" data-name="Bánh mì chả lụa" data-price="15000">
+                            <div class="thumb">
+                                <img src="images/8.jpg" alt="Bánh mì chả lụa">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì chả lụa</h3>
+                                <p>Chả lụa Huế thơm dai, pate, đồ chua.</p>
+                                <div class="card-bottom">
+                                    <span class="price">15.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="bm-xiumai" data-name="Bánh mì xíu mại" data-price="20000">
+                            <div class="thumb">
+                                <img src="images/3.jpg" alt="Bánh mì xíu mại">
+                            </div>
+                            <div class="card-body">
+                                <h3>Bánh mì xíu mại</h3>
+                                <p>Xíu mại thịt viên sốt cà chua nóng hổi.</p>
+                                <div class="card-bottom">
+                                    <span class="price">20.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="category-block" data-category="douong">
+                    <div class="category-header">
+                        <h2>Đồ uống giải nhiệt</h2>
+                        <span>9 món</span>
+                    </div>
+                    <div class="grid-3">
+                        <article class="product-card" data-id="tradao" data-name="Trà đào" data-price="15000">
+                            <div class="thumb">
+                                <span class="badge">Bán chạy</span>
+                                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80" alt="Trà đào">
+                            </div>
+                            <div class="card-body">
+                                <h3>Trà đào</h3>
+                                <p>Trà ủ thơm lừng cùng lát đào giòn ngọt.</p>
+                                <div class="card-bottom">
+                                    <span class="price">15.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="trachanh" data-name="Trà chanh" data-price="12000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&q=80" alt="Trà chanh">
+                            </div>
+                            <div class="card-body">
+                                <h3>Trà chanh</h3>
+                                <p>Trà xanh thanh mát pha chanh tươi.</p>
+                                <div class="card-bottom">
+                                    <span class="price">12.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="tratac" data-name="Trà tắc" data-price="12000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80" alt="Trà tắc">
+                            </div>
+                            <div class="card-body">
+                                <h3>Trà tắc</h3>
+                                <p>Hương tắc thơm dịu, chua ngọt sảng khoái.</p>
+                                <div class="card-bottom">
+                                    <span class="price">12.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="pepsi" data-name="Pepsi" data-price="12000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=500&q=80" alt="Pepsi">
+                            </div>
+                            <div class="card-body">
+                                <h3>Pepsi</h3>
+                                <p>Lon ướp lạnh kèm ly đá mát rượi.</p>
+                                <div class="card-bottom">
+                                    <span class="price">12.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="7up" data-name="7Up" data-price="12000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=500&q=80" alt="7Up">
+                            </div>
+                            <div class="card-body">
+                                <h3>7Up</h3>
+                                <p>Vị chanh có ga mát lạnh giải khát.</p>
+                                <div class="card-bottom">
+                                    <span class="price">12.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="caphesua" data-name="Cà phê sữa đá" data-price="15000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80" alt="Cà phê sữa đá">
+                            </div>
+                            <div class="card-body">
+                                <h3>Cà phê sữa đá</h3>
+                                <p>Cà phê phin đậm đà pha sữa đặc ngọt béo.</p>
+                                <div class="card-bottom">
+                                    <span class="price">15.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="caphemuoi" data-name="Cà phê muối Huế" data-price="18000">
+                            <div class="thumb">
+                                <span class="badge">Đặc sản Huế</span>
+                                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500&q=80" alt="Cà phê muối Huế">
+                            </div>
+                            <div class="card-body">
+                                <h3>Cà phê muối Huế</h3>
+                                <p>Cà phê đậm vị phủ lớp kem muối béo mịn.</p>
+                                <div class="card-bottom">
+                                    <span class="price">18.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="trasua" data-name="Trà sữa trân châu" data-price="20000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?w=500&q=80" alt="Trà sữa trân châu">
+                            </div>
+                            <div class="card-body">
+                                <h3>Trà sữa trân châu</h3>
+                                <p>Hồng trà sữa thơm béo kèm trân châu dai giòn.</p>
+                                <div class="card-bottom">
+                                    <span class="price">20.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="nuocsuoi" data-name="Nước suối" data-price="6000">
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=500&q=80" alt="Nước suối">
+                            </div>
+                            <div class="card-body">
+                                <h3>Nước suối</h3>
+                                <p>Chai 500ml ướp lạnh tinh khiết.</p>
+                                <div class="card-bottom">
+                                    <span class="price">6.000đ</span>
+                                    <div class="action-slot"><button type="button" class="btn-add">+ Thêm</button></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="category-block" data-category="topping">
+                    <div class="category-header">
+                        <h2>Thêm đồ & Topping</h2>
+                        <span>4 lựa chọn</span>
+                    </div>
+                    <div class="grid-2">
+                        <div class="topping-card" data-id="top-banhmi" data-name="Bánh mì thêm" data-price="4000">
+                            <div>
+                                <h3>Bánh mì thêm</h3>
+                                <span>+ 4.000đ · Ổ nóng giòn</span>
+                            </div>
+                            <div class="action-slot"><button type="button" class="btn-plus-circle">+</button></div>
+                        </div>
+
+                        <div class="topping-card" data-id="top-trung" data-name="Trứng thêm" data-price="5000">
+                            <div>
+                                <h3>Trứng thêm</h3>
+                                <span>+ 5.000đ · 1 quả ốp la</span>
+                            </div>
+                            <div class="action-slot"><button type="button" class="btn-plus-circle">+</button></div>
+                        </div>
+
+                        <div class="topping-card" data-id="top-bachi" data-name="Ba chỉ thêm" data-price="8000">
+                            <div>
+                                <h3>Ba chỉ thêm</h3>
+                                <span>+ 8.000đ · Thịt quay giòn bì</span>
+                            </div>
+                            <div class="action-slot"><button type="button" class="btn-plus-circle">+</button></div>
+                        </div>
+
+                        <div class="topping-card" data-id="top-pate" data-name="Pate thêm" data-price="5000">
+                            <div>
+                                <h3>Pate thêm</h3>
+                                <span>+ 5.000đ · Pate nhà làm</span>
+                            </div>
+                            <div class="action-slot"><button type="button" class="btn-plus-circle">+</button></div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="order-sidebar">
+                <div class="order-card">
+                    <div class="order-head">
+                        <h3>🛍️ Đơn hàng của bạn</h3>
+                        <span class="order-badge" id="order-count">0</span>
+                    </div>
+                    <div class="order-items" id="order-items">
+                        <div class="order-empty">
+                            <div class="empty-icon">⚖️</div>
+                            <p>Chưa có món nào trong giỏ. Chọn bánh mì hoặc đồ uống bên cạnh để bắt đầu.</p>
+                        </div>
+                    </div>
+                    <div class="order-footer">
+                        <div class="order-total">
+                            <span>Tổng cộng</span>
+                            <strong id="order-total">0đ</strong>
+                        </div>
+                        <button type="button" class="btn-checkout" id="btn-checkout">Đặt hàng ngay</button>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <footer class="site-footer">
+            <div class="footer-brand">
+                <div class="brand-avatar sm">POW</div>
+                <div>
+                    <strong>Pow Shop — Bread & Drink</strong>
+                    <a href="https://www.google.com/maps/search/?api=1&query=1+Nguyễn+Huệ,+An+Cựu,+TP.+Huế" target="_blank" rel="noopener noreferrer" class="footer-address">
+                        1 Nguyễn Huệ, An Cựu, TP. Huế
+                    </a>
+                </div>
+            </div>
+            <a href="tel:0329580139" class="footer-phone">📞 Hotline: 0329 580 139</a>
+        </footer>
+    </div>
+
+    <script>
+        const cart = new Map();
+        const orderItemsEl = document.getElementById('order-items');
+        const orderCountEl = document.getElementById('order-count');
+        const orderTotalEl = document.getElementById('order-total');
+
+        function formatVND(value) {
+            return value.toLocaleString('vi-VN') + 'đ';
+        }
+
+        function renderCart() {
+            let totalQty = 0;
+            let totalPrice = 0;
+
+            if (cart.size === 0) {
+                orderItemsEl.innerHTML = `
+                    <div class="order-empty">
+                        <div class="empty-icon">⚖️</div>
+                        <p>Chưa có món nào trong giỏ. Chọn bánh mì hoặc đồ uống bên cạnh để bắt đầu.</p>
+                    </div>
+                `;
+                orderCountEl.textContent = '0';
+                orderTotalEl.textContent = '0đ';
+                return;
+            }
+
+            let rows = '';
+            cart.forEach((item, id) => {
+                totalQty += item.qty;
+                const lineTotal = item.qty * item.price;
+                totalPrice += lineTotal;
+                rows += `
+                    <div class="order-row">
+                        <div class="order-row-main">
+                            <strong>${item.name}</strong>
+                            <span>${formatVND(item.price)} × ${item.qty}</span>
+                        </div>
+                        <div class="order-row-right">
+                            <span class="line-price">${formatVND(lineTotal)}</span>
+                            <div class="qty-box">
+                                <button type="button" class="qty-btn" data-delta="-1" data-id="${id}">−</button>
+                                <span class="qty-circle sm">${item.qty}</span>
+                                <button type="button" class="qty-btn" data-delta="1" data-id="${id}">+</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            orderItemsEl.innerHTML = rows;
+            orderCountEl.textContent = String(totalQty);
+            orderTotalEl.textContent = formatVND(totalPrice);
+        }
+
+        function renderCardControl(element) {
+            const id = element.dataset.id;
+            const slot = element.querySelector('.action-slot');
+            const isTopping = element.classList.contains('topping-card');
+            const entry = cart.get(id);
+
+            if (!entry || entry.qty <= 0) {
+                slot.innerHTML = isTopping
+                    ? '<button type="button" class="btn-plus-circle">+</button>'
+                    : '<button type="button" class="btn-add">+ Thêm</button>';
+                slot.querySelector('button').addEventListener('click', () => updateQty(id, 1));
+                return;
+            }
+
+            slot.innerHTML = `
+                <div class="qty-box">
+                    <button type="button" class="qty-btn" data-delta="-1">−</button>
+                    <span class="qty-circle">${entry.qty}</span>
+                    <button type="button" class="qty-btn" data-delta="1">+</button>
+                </div>
+            `;
+            slot.querySelectorAll('.qty-btn').forEach(btn => {
+                btn.addEventListener('click', () => updateQty(id, Number(btn.dataset.delta)));
+            });
+        }
+
+        function updateQty(id, delta) {
+            const el = document.querySelector(`[data-id="${id}"]`);
+            if (!el) return;
+
+            const current = cart.get(id) || {
+                name: el.dataset.name,
+                price: Number(el.dataset.price),
+                qty: 0
+            };
+
+            const nextQty = current.qty + delta;
+            if (nextQty <= 0) {
+                cart.delete(id);
+            } else {
+                cart.set(id, { ...current, qty: nextQty });
+            }
+
+            renderCardControl(el);
+            renderCart();
+        }
+
+        document.querySelectorAll('.product-card, .topping-card').forEach(el => {
+            renderCardControl(el);
+        });
+
+        orderItemsEl.addEventListener('click', event => {
+            const btn = event.target.closest('.qty-btn');
+            if (!btn) return;
+            updateQty(btn.dataset.id, Number(btn.dataset.delta));
+        });
+
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const categoryBlocks = document.querySelectorAll('.category-block');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.dataset.filter;
+                filterButtons.forEach(b => b.classList.toggle('active', b === btn));
+                categoryBlocks.forEach(block => {
+                    block.hidden = target !== 'all' && block.dataset.category !== target;
+                });
+            });
+        });
+
+        document.getElementById('btn-checkout').addEventListener('click', () => {
+            if (cart.size === 0) {
+                alert('Bạn chưa chọn món nào.');
+                return;
+            }
+            alert('Đã ghi nhận đơn hàng tại Pow Shop — 1 Nguyễn Huệ, An Cựu, TP. Huế!');
+        });
+    </script>
+</body>
+</html>
